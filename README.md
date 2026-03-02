@@ -25,7 +25,7 @@ Il utilise DuckDuckGo en mode HTML (bypass JavaScript) pour extraire des liens r
 📦 Installation
 
 ```bash
-git https://github.com/exploit4040/ShadowFind.git
+git clone  https://github.com/exploit4040/ShadowFind.git
 cd ShadowFind
 pip install requests beautifulsoup4
 ```
